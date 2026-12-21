@@ -1,0 +1,15 @@
+{
+  "name": "my_mail_server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@types/smtp-server": "^3.5.13",
+    "smtp-server": "^3.22.1"
+  }
+}
